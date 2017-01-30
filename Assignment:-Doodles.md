@@ -1,6 +1,6 @@
 Kavya Sivanesan – 111323685
 
-Night Light
+## Night Light
 
 ### Problem:
 When in night one should wake up, and do something, they should look for light switches in the dark. This can be difficult for people from different age groups. Looking for a way in the dark when you are in a place you are not used to would also be a tough one.
