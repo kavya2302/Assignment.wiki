@@ -1,4 +1,3 @@
-Assignment: Doodles
 Kavya Sivanesan – 111323685
 
 Night Light
