@@ -8,6 +8,7 @@ When in night one should wake up, and do something, they should look for light s
 Solution:
 A night light guidance. The solution proposed will help one to find a path with ease and minimum lighting without lighting up the whole place. The floor can be divided into grids with sensors in each grid to detect a step on, using the pressure exerted, once detected, the lights in the corresponding row and column will be switched on, as and when the person steps ahead the corresponding lights will be switched on to guide him or her to the desired location.
  
+https://cloud.githubusercontent.com/assets/7194563/22431408/675c9cc8-e6df-11e6-8cfd-ff169ba0f02e.jpg
 
 Affordances:
 The whole system can be controlled by a central power source, which can be used to activate it only in the night. The grids on the floor can detect pressure and the lights can be accordingly switched on and off. The person using this is free to step anywhere on the floor as a reasonable area is covered by every grid.
