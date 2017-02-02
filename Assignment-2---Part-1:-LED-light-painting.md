@@ -11,8 +11,15 @@
    I = 0.005A.
    The current in the circuit is therefore 5 mA.
 
-4. ![](https://cloud.githubusercontent.com/assets/7194563/22535518/a72dee24-e8c9-11e6-8c64-abb5a844ae6d.jpg)
+4. Letters:
+
+   ![](https://cloud.githubusercontent.com/assets/7194563/22535518/a72dee24-e8c9-11e6-8c64-abb5a844ae6d.jpg)
    ![](https://cloud.githubusercontent.com/assets/7194563/22535516/a72a69a2-e8c9-11e6-8182-e00df3d8e2a7.jpg)
+   ![](https://cloud.githubusercontent.com/assets/7194563/22535515/a72a3630-e8c9-11e6-9c97-6ca4b78ef47a.jpg)
+
+   LED Painting:
+
+   
    
 
 
