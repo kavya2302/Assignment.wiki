@@ -3,6 +3,8 @@
 ![](https://cloud.githubusercontent.com/assets/7194563/22535514/a72a10ec-e8c9-11e6-8134-d47dc0a7a2d3.jpg)
 
 2. Fritzing Circuit Diagram
+![](https://cloud.githubusercontent.com/assets/7194563/22536693/bfd9378c-e8d1-11e6-9a0e-090a67cc8557.jpg)
+![](https://cloud.githubusercontent.com/assets/7194563/22536692/bfd8d17a-e8d1-11e6-9234-18f266927afd.jpg)
 
 3. The circuit we constructed was connected to a 5V source port and we connected a Resistor of value 1k Ohm.
    Hence as per Ohm’s Law R = V/I.
