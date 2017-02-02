@@ -11,5 +11,5 @@
    I = 0.005A.
    The current in the circuit is therefore 5 mA.
 
-4. 
+4. ![](https://cloud.githubusercontent.com/assets/7194563/22535518/a72dee24-e8c9-11e6-8c64-abb5a844ae6d.jpg)
 
