@@ -6,6 +6,10 @@
 ![](https://cloud.githubusercontent.com/assets/7194563/22536693/bfd9378c-e8d1-11e6-9a0e-090a67cc8557.jpg)
 ![](https://cloud.githubusercontent.com/assets/7194563/22536692/bfd8d17a-e8d1-11e6-9234-18f266927afd.jpg)
 
+Actual Circuit:
+
+![](https://cloud.githubusercontent.com/assets/7194563/22536833/1b253bc6-e8d3-11e6-9bbd-7df1d897eda1.PNG)
+
 3. The circuit we constructed was connected to a 5V source port and we connected a Resistor of value 1k Ohm.
    Hence as per Ohm’s Law R = V/I.
    1000 Ohm = 5V/I.
