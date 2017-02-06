@@ -82,7 +82,13 @@ void loop(void) {
 ![](https://cloud.githubusercontent.com/assets/7194563/22656394/3d49e242-ec61-11e6-8772-620fc64f5cf5.jpg)
 
 * RC Filtering
+Low pass filter circuit was created with 0.0001mF capacitor
 
+RC time value decreases with resistance value, so as and when the pressure applied on FSR increases the RC time varies from 30000 to 4
+Cut-off frequency
+ = 1/(2*PI*RC)
+ = 1/(2*PI*4)
+ = 0.0398 Hz
 
 
 
