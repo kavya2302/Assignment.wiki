@@ -12,7 +12,10 @@ The case in 3D with the tabs:
 A snapshot of the svg created using Inkscape:
 ![svg](https://cloud.githubusercontent.com/assets/7194563/23028321/0466371a-f435-11e6-87e7-9881776790eb.JPG)
 
-Pencil sketch for the slot measurements, without tabs.
+Pencil sketch for the slot measurements, without tabs:
+![image1 2](https://cloud.githubusercontent.com/assets/7194563/23028599/d00edcdc-f435-11e6-976c-1a67b150ee1d.JPG)
+![image2](https://cloud.githubusercontent.com/assets/7194563/23028598/d009887c-f435-11e6-9513-2da79964b711.JPG)
+
 
 
 
