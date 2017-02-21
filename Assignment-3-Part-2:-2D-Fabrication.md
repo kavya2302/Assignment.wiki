@@ -1,4 +1,7 @@
 The following plan was imported to Inkscape:
 
-Vector printing:
+Vector printing from Inkscape:
+
+
+
 
