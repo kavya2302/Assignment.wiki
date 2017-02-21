@@ -2,6 +2,8 @@ The following plan was imported to Inkscape:
 
 Vector printing from Inkscape:
 
+Photos of the Arduino case we fabricated:
+
 ![image1](https://cloud.githubusercontent.com/assets/7194563/23147115/7b4b60bc-f7aa-11e6-9613-fd9b0b598575.JPG)
 ![image2](https://cloud.githubusercontent.com/assets/7194563/23147114/7b4ab5b8-f7aa-11e6-9c43-aa714db3b162.JPG)
 ![image3](https://cloud.githubusercontent.com/assets/7194563/23147113/7b4a65ea-f7aa-11e6-8a13-63e0e0c56988.JPG)
