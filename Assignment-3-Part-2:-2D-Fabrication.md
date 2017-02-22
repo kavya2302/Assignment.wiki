@@ -1,6 +1,6 @@
-The following plan was imported to Inkscape:
+The following plan was imported to Inkscape and Vector printing was done:
 
-Vector printing from Inkscape:
+
 
 Photos of the Arduino case we fabricated:
 
