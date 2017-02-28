@@ -3,12 +3,12 @@ In order to 3D Print the mouse we had created in the previous assignment, we cre
 
 
 We used Flash Print with the following setting:
-Material: PLA
-Color: Black
-Raft/Support: No
-Temperature: 210/80
-Fill Density: 10%
-Fill Pattern: Hexagon
+Material: PLA,
+Color: Black,
+Raft/Support: No,
+Temperature: 210/80,
+Fill Density: 10%,
+Fill Pattern: Hexagon.
 
 The 3D Mouse we printed:
 
