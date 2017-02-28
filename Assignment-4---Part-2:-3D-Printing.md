@@ -16,6 +16,6 @@ The 3D Mouse we printed:
 ![image4 1](https://cloud.githubusercontent.com/assets/7194563/23409944/7c4b1722-fd9b-11e6-9562-59dd7c522a04.JPG)
 ![image1 2](https://cloud.githubusercontent.com/assets/7194563/23409946/7c5be174-fd9b-11e6-8e8b-4f09a8b8bca0.JPG)
 
-The the mouse we printed had a smooth surface.
+The the mouse we printed had a smooth surface, however the layers are prominent.
 
 Initially we had a problem while printing as the temperature of the platform was not high enough, after printing one layer when the second layer should have started to print, the first layer came off the platform. When we increased the temperature of the platform this problem was solved.
