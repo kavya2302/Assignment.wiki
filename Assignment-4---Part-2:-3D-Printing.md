@@ -1,6 +1,6 @@
 In order to 3D Print the mouse we had created in the previous assignment, we create a .stl (STereoLithography) file for the model we created in FreeCAD.
 
-
+![stl](https://cloud.githubusercontent.com/assets/7194563/23390953/31fc8022-fd3f-11e6-9eb3-b6aa856f20a6.JPG)
 
 We used Flash Print with the following setting:
 Material: PLA,
