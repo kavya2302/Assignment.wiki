@@ -14,11 +14,7 @@ The 3D Mouse we printed:
 
 
 
-
-
-We used supports. The the mouse we printed had a smooth surface.
-
-
+The the mouse we printed had a smooth surface.
 
 
 
