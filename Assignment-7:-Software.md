@@ -95,3 +95,6 @@ Signifiers:
 
 
 5. “OK” button to indicate user that clicking on this button activates the actions mapped.
+
+
+In this iteration of the software design we have designed how the UI would look like and the worked on getting the readings of the sensors in the Wiimote. We hope this is a good start to the software design of our project. In the next iteration we will be working on the UI design and formulating gestures using the Wiimote.
