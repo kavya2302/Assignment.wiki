@@ -1,4 +1,4 @@
-#Sensor/Hardware Interaction:
+Sensor/Hardware Interaction:
 The hardware we are using is the Wii Remote, the sensors in it are:
 Accelerometer
 Gyroscope
