@@ -24,7 +24,20 @@ Once the user clicks OK the mapping will be done by the underlying software, aft
 
 Following is a code snippet as to how this can be done:
 
+QVector3D Accelerometer::getOrientation() {
+  return QVector3D(_orient->pitch, _orient->roll, _orient->yaw);
+  // TODO: There are raw variants, too
+}
 
+QVector3D Accelerometer::getGravity() {
+  return QVector3D(_gforce->x, _gforce->y, _gforce->z);
+}
+
+QVector3D Accelerometer::getGravityRaw() {
+  return QVector3D(_accel->x, _accel->y, _accel->z);
+}
+
+The readings of orientation, gravity of the wiimote can be used to identify the gestures.
 
 Affordances:
 
