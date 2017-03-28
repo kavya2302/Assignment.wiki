@@ -98,3 +98,9 @@ Signifiers:
 
 
 In this iteration of the software design we have designed how the UI would look like and the worked on getting the readings of the sensors in the Wiimote. We hope this is a good start to the software design of our project. In the next iteration we will be working on the UI design and formulating gestures using the Wiimote. We also plan to extend gesture mapping to multiple applications. We can provide tabs for different applications and let the user configure gesture to action mapping for each.
+
+UI Design decisions and considerations:
+* Buttons and labels divided into columns to be visually appealing and easy to read. The dropdowns have arrows and clearly indicate that they are meant to be clicked on to reveal a full list of options.
+* Sufficient spacing between each row
+* We plan to have some sort of animation demonstrating gestures. It's hard to accurately describe gestures using just text. Visualizations help describe exactly what the user has to do to perform gestures.
+* Tabs at the top, divided by application, for navigation. This also allows the user to only focus on what they care about. They don't want to read through the options for all the apps; just what they want.
