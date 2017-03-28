@@ -27,14 +27,18 @@ Following is a code snippet as to how this can be done:
 Affordances:
 
 Affordances of Wiimote-
----1.It is a rectangular light weight remote(one-handed remote controlled device).So its affordance is holding in one hand and providing grip to users.
----2.It is a wireless remote so it can be rotated in space without any restriction so this is the affordance we are using for our gesture recognition, for change in it’s orientation we can map an action.
----3. Wiimote includes accelerometer that senses acceleration along 3 axes, which is an affordance through which we will be able to record the values when user moved his hand.
----4. It can connect with laptops using Bluetooth wireless link. This affordance will be utilized to transfer sensor values from wiimote to laptop to perform appropriate action.
+1.It is a rectangular light weight remote(one-handed remote controlled device).So its affordance is holding in one hand and providing grip to users.
+
+2.It is a wireless remote so it can be rotated in space without any restriction so this is the affordance we are using for our gesture recognition, for change in it’s orientation we can map an action.
+
+3. Wiimote includes accelerometer that senses acceleration along 3 axes, which is an affordance through which we will be able to record the values when user moved his hand.
+
+4. It can connect with laptops using Bluetooth wireless link. This affordance will be utilized to transfer sensor values from wiimote to laptop to perform appropriate action.
 
 Affordances of laptop-
----1.Bluetooth adaptor to connect to wiimote.
----2.Affordance of laptop that an application can be installed with simple menu to configure wiimote actions. 
+1.Bluetooth adaptor to connect to wiimote.
+
+2.Affordance of laptop that an application can be installed with simple menu to configure wiimote actions. 
  
 Affordances of application-
 A desktop application(Configuration menu) created for the user to manually map gestures to actions for different applications.
