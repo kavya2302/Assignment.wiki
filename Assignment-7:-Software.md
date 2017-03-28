@@ -1,4 +1,6 @@
 Sensor/Hardware Interaction:
+
+
 The hardware we are using is the Wii Remote, the sensors in it are:
 Accelerometer
 Gyroscope
@@ -27,6 +29,8 @@ Following is a code snippet as to how this can be done:
 Affordances:
 
 Affordances of Wiimote-
+
+
 1.It is a rectangular light weight remote(one-handed remote controlled device).So its affordance is holding in one hand and providing grip to users.
 
 2.It is a wireless remote so it can be rotated in space without any restriction so this is the affordance we are using for our gesture recognition, for change in it’s orientation we can map an action.
@@ -36,18 +40,36 @@ Affordances of Wiimote-
 4. It can connect with laptops using Bluetooth wireless link. This affordance will be utilized to transfer sensor values from wiimote to laptop to perform appropriate action.
 
 Affordances of laptop-
+
+
 1.Bluetooth adaptor to connect to wiimote.
 
 2.Affordance of laptop that an application can be installed with simple menu to configure wiimote actions. 
  
 Affordances of application-
+
+
 A desktop application(Configuration menu) created for the user to manually map gestures to actions for different applications.
+
+
 1. Creating an application will let user open the configuration menu. We are utilizing here the affordance of simple desktop application that can be opened through laptop.
+
+
 2. QT Quick UI forms provide options to add buttons, dropdown, texts. This will be added in the UI form of our application  to create a simple configuration menu.
+
+
 3. Affordance of dropdown to store multiple values so each user can give different actions for single gesture making it customizable according to user requirements. 
+
+
 4. Buttons in the applications will let the user save and activate the gestures for actions they selected.
+
+
 5. Affordance of user to use the application and map the gestures to the action desired.
 
 Signifiers:
-Status of the Wii remote sensors.
-The action executed when the gesture is done.
+
+
+1. Status of the Wii remote sensors.
+
+
+2. The action executed when the gesture is done.
