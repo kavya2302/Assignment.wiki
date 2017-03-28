@@ -73,3 +73,12 @@ Signifiers:
 
 
 2. The action executed when the gesture is done.
+
+
+3. Application Name or Icon that will indicate that it’s a wiimote configuration menu.
+
+
+4. Texts or icon used for each gesture so that user can understand the motion of wiimote and map the action accordingly.
+
+
+5. “OK” button to indicate user that clicking on this button activates the actions mapped.
