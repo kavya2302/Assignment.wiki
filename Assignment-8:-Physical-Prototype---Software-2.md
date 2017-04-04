@@ -14,5 +14,14 @@ This is our training data set, and we use GRT GUI in order to train our sensor d
 
 We used Classification mode, with 2 inputs, and 1 output.
 
+Confusion Matrix
+![cm](https://cloud.githubusercontent.com/assets/7194563/24641318/da991d14-18cc-11e7-9464-44fa28860870.JPG)
+
+PCA
+![pca](https://cloud.githubusercontent.com/assets/7194563/24641319/da99b2e2-18cc-11e7-9e1a-0f8684938fed.JPG)
+
+Time series Graph
+![ts](https://cloud.githubusercontent.com/assets/7194563/24641320/da99dd62-18cc-11e7-9a90-540238b25058.JPG)
+
 
 
