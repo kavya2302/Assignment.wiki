@@ -10,5 +10,9 @@ Following is the snapshot of the CSV file:
 
 ![csv](https://cloud.githubusercontent.com/assets/7194563/24641219/e9cd94d2-18cb-11e7-9c36-8a6c57b6084b.JPG)
 
-This is our training data set:
+This is our training data set, and we use GRT GUI in order to train our sensor data. 
+
+We used Classification mode, with 2 inputs, and 1 output.
+
+
 
