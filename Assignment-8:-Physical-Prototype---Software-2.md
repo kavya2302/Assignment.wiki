@@ -7,3 +7,8 @@ Data collection:
 We performed a basic gesture: Shake Down and recorded the data for the same and used GRT to train the data.
 
 Following is the snapshot of the CSV file:
+
+![csv](https://cloud.githubusercontent.com/assets/7194563/24641219/e9cd94d2-18cb-11e7-9c36-8a6c57b6084b.JPG)
+
+This is our training data set:
+
