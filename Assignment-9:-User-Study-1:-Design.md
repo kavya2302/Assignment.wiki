@@ -46,9 +46,8 @@ Why to remember shortcuts if simple hand motions does the work for you! :P
 
 In order to measure the quality of this application, we plan to use the following methods for the purpose of comparison to the conventional method.
 
+The time taken to perform the actions using Wiirdo vs the time taken by the conventional method. Also the user doesn't have to be physically present in front of the laptop to perform the task.
 
-time
-ease of use
-configuration
-gifs for gestures
+Ease of use can be determined how any random user and use this. We plan to provide gif for the gestures so that the user can refer to get a clear idea.
 
+The configuration of the application in the user's system should not take too much effort.
