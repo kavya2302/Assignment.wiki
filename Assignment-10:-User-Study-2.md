@@ -2,7 +2,9 @@ Progress in Software part:
 
 We had planned to trigger key strokes programmatically after mapping the gestures with actions. We have been able to write code to trigger actions on OS and active applications.
 Following is a code snippet to trigger the Key combination: Alt+Tab, to switch between active applications:
-   {
+   
+
+{
     BYTE keyState[256];
     GetKeyboardState((LPBYTE)&keyState);
              
@@ -17,6 +19,8 @@ Following is a code snippet to trigger the Key combination: Alt+Tab, to switch b
     }
 
 Following is a code snippet to trigger Play and Pause on Windows Media Player Application:
+
+
 
 //key_press
 keybd_event( VK_MEDIA_PLAY_PAUSE,
