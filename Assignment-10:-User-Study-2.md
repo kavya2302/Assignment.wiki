@@ -26,23 +26,23 @@ Following is a code snippet to trigger Play and Pause on Windows Media Player Ap
 
                                                                                                                            
 
-//key_press
+                          //key_press
 
 
-keybd_event( VK_MEDIA_PLAY_PAUSE,
-                          0xB3,
-                          KEYEVENTF_EXTENDEDKEY | 0,
-                          0 );
+                          keybd_event( VK_MEDIA_PLAY_PAUSE,
+                                       0xB3,
+                                       KEYEVENTF_EXTENDEDKEY | 0,
+                                       0 );
 
 
 
-//key_release
+                           //key_release
 
 
-keybd_event( VK_MEDIA_PLAY_PAUSE,
-                          0xB3,
-                          KEYEVENTF_EXTENDEDKEY | KEYEVENTF_KEYUP,
-                          0);
+                           keybd_event( VK_MEDIA_PLAY_PAUSE,
+                                        0xB3,
+                                        KEYEVENTF_EXTENDEDKEY | KEYEVENTF_KEYUP,
+                                        0 );
 
 Actions need to be coded for both key press and release.
 
