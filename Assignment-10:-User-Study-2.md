@@ -6,7 +6,7 @@ Following is a code snippet to trigger the Key combination: Alt+Tab, to switch b
 
                                                                                                                            
                                                                                                                           
-{
+
 
 
     BYTE keyState[256];
@@ -20,7 +20,7 @@ Following is a code snippet to trigger the Key combination: Alt+Tab, to switch b
                           0xB8,
                           KEYEVENTF_EXTENDEDKEY | KEYEVENTF_KEYUP,
                           0);
-    }
+    
 
 Following is a code snippet to trigger Play and Pause on Windows Media Player Application:
 
