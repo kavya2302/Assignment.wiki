@@ -5,6 +5,8 @@ Following is a code snippet to trigger the Key combination: Alt+Tab, to switch b
    
                                                                                                                           
 {
+
+
     BYTE keyState[256];
     GetKeyboardState((LPBYTE)&keyState);
  
@@ -23,11 +25,15 @@ Following is a code snippet to trigger Play and Pause on Windows Media Player Ap
                                                                                                                            
 
 //key_press
+
+
 keybd_event( VK_MEDIA_PLAY_PAUSE,
                           0xB3,
                           KEYEVENTF_EXTENDEDKEY | 0,
                           0 );
 //key_release
+
+
 keybd_event( VK_MEDIA_PLAY_PAUSE,
                           0xB3,
                           KEYEVENTF_EXTENDEDKEY | KEYEVENTF_KEYUP,
