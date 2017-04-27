@@ -4,3 +4,8 @@ DTW creates a template series for all the gestures we plan to train and then com
 We tested our prototype by printing the recognized gesture and also when the gesture is not recognized. We have also made the Key sender module independent of OS, so when there is a keystroke not valid for a particular key stroke, the same will be displayed.
 
 We performed the user study and following is our analysis based on the user feed back we got from the following Google forms:
+https://docs.google.com/a/cs.stonybrook.edu/forms/d/e/1FAIpQLScf61LjTWs-vLrrAcYiVwd4LZ_lQnCciBh6p3wtEDa2zaKwRw/viewform
+
+Following is our feedback and analysis:
+
+
