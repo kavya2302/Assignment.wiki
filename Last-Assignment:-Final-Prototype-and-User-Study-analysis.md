@@ -11,7 +11,10 @@ We tested our prototype by printing the recognized gesture and also when the ges
 
 
 # User Study
-We performed the study on 12 users and asked them to type letters on notepad using wiimote and without wiimote. We noted the time taken ,retries,accuracy.Following is our analysis based on the user feed back we got from the following Google forms:
+Our User study followed **Experimental Design**.
+We performed the study on 12 users and asked them to type letters on notepad **using wiimote** and  **without using wiimote**. We noted the time taken ,retries,accuracy.
+
+Following is our analysis based on the user feed back we got from the following Google forms:
 https://docs.google.com/a/cs.stonybrook.edu/forms/d/e/1FAIpQLScf61LjTWs-vLrrAcYiVwd4LZ_lQnCciBh6p3wtEDa2zaKwRw/viewform
 Following is our feedback and analysis:\
 
